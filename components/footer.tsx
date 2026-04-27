@@ -1,6 +1,6 @@
 import { Github, ExternalLink, FileText } from "lucide-react";
 
-const GITHUB_URL = "https://github.com/NaNa7Miiii/Banking_Agent";
+const GITHUB_URL = "https://github.com/NaNa7Miiii/Banking-Agent";
 const LARK_URL =
   "https://pjpyt82qr0f2.jp.larksuite.com/wiki/MIJFwL01WieDI7k3tuhjgFV5pEh";
 
